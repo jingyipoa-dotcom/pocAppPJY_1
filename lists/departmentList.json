@@ -12,7 +12,7 @@
                 "hrefParam": "",
                 "rules": [],
                 "label": "Edit",
-                "href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/add_new_department/{id}",
+                "href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/add_new_department/add_new_department?{id}&_mode=edit",
                 "confirmation": "",
                 "link-css-display-type": "btn btn-sm btn-primary",
                 "datalist_type": "row_action",
