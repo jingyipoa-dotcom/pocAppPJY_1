@@ -44,6 +44,14 @@
         {
             "filterable": true,
             "hidden": "false",
+            "name": "id",
+            "id": "column_3",
+            "label": "ID",
+            "sortable": "false"
+        },
+        {
+            "filterable": true,
+            "hidden": "false",
             "name": "department_code",
             "id": "column_0",
             "label": "Department Code",
