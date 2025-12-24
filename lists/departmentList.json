@@ -1,18 +1,63 @@
 {
-    "rowActions": [],
-    "columns": [],
-    "name": "Department Listing",
-    "pageSize": "0",
-    "orderBy": "",
-    "description": "",
-    "id": "departmentList",
-    "filters": [],
-    "binder": {
-        "name": "",
+    "template": {
         "className": "",
         "properties": {}
     },
-    "actions": [],
+    "rowActions": [{
+        "className": "org.joget.apps.datalist.lib.HyperlinkDataListAction",
+        "id": "rowAction_0",
+        "properties": {
+            "hrefColumn": "",
+            "hrefParam": "",
+            "rules": [{
+                "field": "department_name",
+                "join": "AND",
+                "value": "Department Name",
+                "operator": "="
+            }],
+            "label": "Hyperlink",
+            "href": "http://localhost:8080/jw/web/console/app/pocAppPJY/1/form/builder/addDepartment",
+            "confirmation": "",
+            "link-css-display-type": "btn btn-sm btn-primary",
+            "datalist_type": "row_action",
+            "iconIncluded": false,
+            "target": "_self",
+            "header_label": ""
+        }
+    }],
+    "columns": [
+        {
+            "filterable": true,
+            "hidden": "false",
+            "name": "department_name",
+            "id": "column_1",
+            "label": "Department Name",
+            "sortable": "false"
+        },
+        {
+            "filterable": true,
+            "hidden": "false",
+            "name": "department_code",
+            "id": "column_0",
+            "label": "Department Code",
+            "sortable": "false"
+        }
+    ],
+    "pageSize": "0",
+    "orderBy": "",
+    "description": "",
+    "filters": [],
     "pageSizeSelectorOptions": "10,20,30,40,50,100",
+    "name": "Department Listing",
+    "id": "departmentList",
+    "binder": {
+        "className": "org.joget.apps.datalist.lib.FormRowDataListBinder",
+        "properties": {
+            "formDefId": "addDepartment",
+            "extraCondition": "",
+            "cacheRowCount": ""
+        }
+    },
+    "actions": [],
     "order": ""
 }
