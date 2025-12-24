@@ -1,5 +1,4 @@
 <appDefinition>
-   <appId>pocAppPJY</appId>
    <id>pocAppPJY</id>
    <version></version>
    <name>POC App - PJY</name>
@@ -12,6 +11,5 @@
    <environmentVariableList/>
    <messageList/>
    <resourceList/>
-   <license>SxQCE54Y6eBFB0GDndUT/ddpeO/U8jZg8OGlPLLWQAnNKfQ2rsPkLGVGQUpubGMj</license>
    <createdBy>admin</createdBy>
 </appDefinition>
