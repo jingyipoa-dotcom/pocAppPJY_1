@@ -83,11 +83,8 @@
             "properties": {
                 "hide": "",
                 "permission": {
-                    "className": "org.joget.apps.userview.lib.UserPermission",
-                    "properties": {
-                        "allowedUsernames": "cat",
-                        "orgId": "ORG-001"
-                    }
+                    "className": "",
+                    "properties": {}
                 },
                 "comment": "",
                 "label": "Departments",
