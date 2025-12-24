@@ -1,25 +1,101 @@
 {
     "className": "org.joget.apps.userview.model.Userview",
-    "categories": [{
-        "className": "org.joget.apps.userview.model.UserviewCategory",
-        "menus": [{
-            "className": "org.joget.apps.userview.lib.HtmlPage",
+    "categories": [
+        {
+            "className": "org.joget.apps.userview.model.UserviewCategory",
+            "menus": [{
+                "className": "org.joget.apps.userview.lib.HtmlPage",
+                "properties": {
+                    "userviewCacheDuration": "",
+                    "userviewCacheScope": "",
+                    "id": "76c5b83c-b76f-42ca-b1e2-e214d1b7744c",
+                    "label": "Welcome",
+                    "enableOffline": "",
+                    "customId": "welcome",
+                    "content": "<p>p<\/p>",
+                    "style-display": "none"
+                }
+            }],
             "properties": {
-                "userviewCacheDuration": "",
-                "userviewCacheScope": "",
-                "id": "76c5b83c-b76f-42ca-b1e2-e214d1b7744c",
-                "label": "Welcome",
-                "enableOffline": "",
-                "customId": "welcome",
-                "content": "<p>p<\/p>",
-                "style-display": "none"
+                "id": "category-EE74E4F4426241BD9BC3BC73B1D24AC7",
+                "label": "<i class='fa fa-home'><\/i> Home"
             }
-        }],
-        "properties": {
-            "id": "category-EE74E4F4426241BD9BC3BC73B1D24AC7",
-            "label": "<i class='fa fa-home'><\/i> Home"
+        },
+        {
+            "className": "org.joget.apps.userview.model.UserviewCategory",
+            "menus": [
+                {
+                    "className": "org.joget.apps.userview.lib.FormMenu",
+                    "properties": {
+                        "loadDataWithKey": "",
+                        "redirectUrlOnCancel": "",
+                        "actionOnCancel": "",
+                        "redirectTargetOnCancel": "top",
+                        "customFooter": "",
+                        "paramName": "",
+                        "enableOffline": "",
+                        "afterSavedReloadTarget": "true",
+                        "customId": "add_new_department",
+                        "showInPopupDialog": "",
+                        "readonly": "",
+                        "cancelButtonLabel": "",
+                        "actionAfterSaved": "",
+                        "id": "756A8964BA8D41FEB9A9A106415ABEC5",
+                        "iconIncluded": false,
+                        "redirectUrlAfterComplete": "",
+                        "fieldPassover": "",
+                        "formId": "addDepartment",
+                        "customHeader": "",
+                        "fieldPassoverMethod": "append",
+                        "redirectTargetOnComplete": "",
+                        "keyName": "",
+                        "label": "Add New Department",
+                        "messageShowAfterComplete": "",
+                        "userviewCacheDuration": "",
+                        "submitButtonLabel": "",
+                        "userviewCacheScope": "",
+                        "readonlyLabel": "true"
+                    }
+                },
+                {
+                    "className": "org.joget.apps.userview.lib.DataListMenu",
+                    "properties": {
+                        "cacheAllLinks": "",
+                        "customHeader": "",
+                        "keyName": "",
+                        "customFooter": "",
+                        "label": "Department Listing",
+                        "enableOffline": "",
+                        "customId": "",
+                        "buttonPosition": "bothLeft",
+                        "datalistId": "departmentList",
+                        "checkboxPosition": "left",
+                        "selectionType": "multiple",
+                        "userviewCacheDuration": "",
+                        "cacheListAction": "",
+                        "userviewCacheScope": "",
+                        "rowCount": "",
+                        "id": "1BAC41646E5E4E27FA1010575AE79F76",
+                        "iconIncluded": false
+                    }
+                }
+            ],
+            "properties": {
+                "hide": "",
+                "permission": {
+                    "className": "org.joget.apps.userview.lib.UserPermission",
+                    "properties": {
+                        "allowedUsernames": "cat",
+                        "orgId": "ORG-001"
+                    }
+                },
+                "comment": "",
+                "label": "Departments",
+                "id": "category-C91A0F7BE3964192E39A57DB89139257",
+                "iconIncluded": false
+            }
         }
-    }],
+    ],
     "properties": {
         "logoutText": "Logout",
         "welcomeMessage": "#date.EEE, d MMM yyyy#",
@@ -29,13 +105,14 @@
         "id": "orderFormUI"
     },
     "setting": {"properties": {
-        "mobileViewDisabled": "",
         "userviewDescription": "",
-        "mobileCacheEnabled": "",
         "userviewId": "orderFormUI",
         "theme": {
             "className": "org.joget.apps.userview.lib.Dx8TrimedaTheme",
-            "properties": {}
+            "properties": {
+                "mobileViewDisabled": "",
+                "mobileCacheEnabled": ""
+            }
         },
         "permission": {
             "className": "org.joget.apps.userview.lib.LoggedInUserPermission",
