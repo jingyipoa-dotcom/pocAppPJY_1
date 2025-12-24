@@ -35,7 +35,7 @@
                         "paramName": "",
                         "enableOffline": "",
                         "afterSavedReloadTarget": "true",
-                        "customId": "",
+                        "customId": "add_new_department",
                         "showInPopupDialog": "",
                         "readonly": "",
                         "cancelButtonLabel": "",
