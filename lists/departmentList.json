@@ -5,29 +5,13 @@
     },
     "rowActions": [
         {
-            "className": "org.joget.marketplace.FormUpdateProcessToolDatalistAction",
+            "className": "org.joget.apps.datalist.lib.HyperlinkDataListAction",
             "id": "rowAction_2",
             "properties": {
-                "debug": "false",
-                "rules": [],
-                "label": "Edit",
-                "confirmation": "",
-                "datalist_type": "row_action",
-                "header_label": "",
-                "htmlScript": "",
-                "popupFormPostProcessing": "",
-                "delay": "0",
-                "popupFormId": "addDepartment",
-                "processTool": {
-                    "className": "",
-                    "properties": {}
-                },
-                "additionalDataListAction": {
-                    "className": "",
-                    "properties": {}
-                },
+                "label": "Hyperlink",
                 "link-css-display-type": "btn btn-sm btn-primary",
-                "iconIncluded": false
+                "datalist_type": "row_action",
+                "target": "_self"
             }
         },
         {
@@ -53,17 +37,18 @@
         {
             "filterable": true,
             "hidden": "false",
-            "name": "department_name",
-            "id": "column_1",
-            "label": "Department Name",
-            "sortable": "false"
+            "name": "department_code",
+            "id": "column_0",
+            "label": "Department Code",
+            "sortable": "false",
+            "datalist_type": "column"
         },
         {
             "filterable": true,
             "hidden": "false",
-            "name": "department_code",
-            "id": "column_0",
-            "label": "Department Code",
+            "name": "department_name",
+            "id": "column_1",
+            "label": "Department Name",
             "sortable": "false"
         }
     ],
