@@ -11,7 +11,7 @@
                 "hrefColumn": "department_code",
                 "hrefParam": "department_code",
                 "rules": [],
-                "label": "Hyperlink",
+                "label": "Edit",
                 "href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/add_new_department/{department_code}",
                 "confirmation": "",
                 "link-css-display-type": "btn btn-sm btn-primary",
