@@ -3,28 +3,46 @@
         "className": "",
         "properties": {}
     },
-    "rowActions": [{
-        "className": "org.joget.apps.datalist.lib.HyperlinkDataListAction",
-        "id": "rowAction_0",
-        "properties": {
-            "hrefColumn": "",
-            "hrefParam": "",
-            "rules": [{
-                "field": "department_name",
-                "join": "AND",
-                "value": "Department Name",
-                "operator": "="
-            }],
-            "label": "Hyperlink",
-            "href": "http://localhost:8080/jw/web/console/app/pocAppPJY/1/form/builder/addDepartment",
-            "confirmation": "",
-            "link-css-display-type": "btn btn-sm btn-primary",
-            "datalist_type": "row_action",
-            "iconIncluded": false,
-            "target": "_self",
-            "header_label": ""
+    "rowActions": [
+        {
+            "className": "org.joget.marketplace.FormUpdateProcessToolDatalistAction",
+            "id": "rowAction_2",
+            "properties": {
+                "debug": "false",
+                "rules": [],
+                "label": "Edit",
+                "confirmation": "",
+                "datalist_type": "row_action",
+                "header_label": "",
+                "htmlScript": "",
+                "popupFormPostProcessing": "",
+                "delay": "0",
+                "popupFormId": "addDepartment",
+                "processTool": {
+                    "className": "",
+                    "properties": {}
+                },
+                "additionalDataListAction": {
+                    "className": "",
+                    "properties": {}
+                },
+                "link-css-display-type": "btn btn-sm btn-primary",
+                "iconIncluded": false
+            }
+        },
+        {
+            "className": "org.joget.apps.datalist.lib.FormRowDeleteDataListAction",
+            "id": "rowAction_1",
+            "properties": {
+                "deleteFiles": "false",
+                "deleteGridData": "false",
+                "deleteSubformData": "false",
+                "label": "Delete",
+                "link-css-display-type": "btn btn-sm btn-danger",
+                "abortRelatedRunningProcesses": "false"
+            }
         }
-    }],
+    ],
     "columns": [
         {
             "filterable": true,
