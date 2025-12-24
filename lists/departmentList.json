@@ -34,12 +34,18 @@
             "className": "org.joget.apps.datalist.lib.FormRowDeleteDataListAction",
             "id": "rowAction_1",
             "properties": {
-                "deleteFiles": "false",
-                "deleteGridData": "false",
-                "deleteSubformData": "false",
+                "deleteFiles": "true",
+                "deleteGridData": "true",
+                "formDefId": "addDepartment",
+                "deleteSubformData": "true",
+                "rules": [],
                 "label": "Delete",
+                "confirmation": "",
                 "link-css-display-type": "btn btn-sm btn-danger",
-                "abortRelatedRunningProcesses": "false"
+                "datalist_type": "row_action",
+                "iconIncluded": false,
+                "abortRelatedRunningProcesses": "true",
+                "header_label": ""
             }
         }
     ],
