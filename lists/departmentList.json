@@ -8,8 +8,8 @@
             "className": "org.joget.apps.datalist.lib.HyperlinkDataListAction",
             "id": "rowAction_2",
             "properties": {
-                "hrefColumn": "",
-                "hrefParam": "",
+                "hrefColumn": "ID",
+                "hrefParam": "id",
                 "rules": [],
                 "label": "Edit",
                 "href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/add_new_department/add_new_department?id={id}&_mode=edit",
