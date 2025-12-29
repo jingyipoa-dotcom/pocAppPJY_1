@@ -34,7 +34,7 @@
                         "format": "ID-??????",
                         "workflowVariable": "",
                         "envVariable": "counter",
-                        "isDistributedGeneration": "true",
+                        "isDistributedGeneration": "",
                         "label": "Order ID",
                         "id": "order_id"
                     }
