@@ -18,7 +18,7 @@
                         "showRowNumber": "true",
                         "validateMaxRow": "",
                         "disabledDelete": "",
-                        "validateMinRow": "",
+                        "validateMinRow": "1",
                         "errorMessage": "Invalid number of rows",
                         "validator": {
                             "className": "",
@@ -77,6 +77,33 @@
                         ],
                         "customSettings": "",
                         "id": "orders"
+                    }
+                },
+                {
+                    "className": "org.joget.apps.form.lib.TextField",
+                    "properties": {
+                        "requiredSanitize": "",
+                        "maxlength": "",
+                        "validator": {
+                            "className": "org.joget.apps.form.lib.BeanShellValidator",
+                            "properties": {
+                                "decoration": "",
+                                "script": "var ordersJson = formData.get(\"orders\");\n\nvar total = 0;\n\nif (ordersJson != null && ordersJson != \"\") {\n    var orders = JSON.parse(ordersJson);\n\n    for (var i = 0; i < orders.length; i++) {\n        var qty = orders[i].order_qty;\n        if (qty != null && qty != \"\") {\n            total += parseInt(qty);\n        }\n    }\n}\n\nformData.put(\"total_order_qty\", total.toString());"
+                            }
+                        },
+                        "label": "Text Field",
+                        "disableIncrementDecrementArrow": "",
+                        "encryption": "",
+                        "readonly": "",
+                        "size": "",
+                        "workflowVariable": "",
+                        "style": "",
+                        "id": "field3",
+                        "placeholder": "",
+                        "iconIncluded": false,
+                        "value": "",
+                        "readonlyLabel": "",
+                        "storeNumeric": ""
                     }
                 }
             ],
