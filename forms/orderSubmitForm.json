@@ -123,7 +123,7 @@
                         },
                         "useThousandSeparator": "",
                         "label": "total qty",
-                        "numOfDecimal": "2",
+                        "numOfDecimal": "0",
                         "workflowVariable": "",
                         "style": "us",
                         "id": "total_qty",
