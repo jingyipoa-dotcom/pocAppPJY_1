@@ -3,6 +3,31 @@
         "elements": [{
             "elements": [
                 {
+                    "className": "org.joget.apps.form.lib.TextField",
+                    "properties": {
+                        "requiredSanitize": "",
+                        "permissionHidden": "",
+                        "maxlength": "",
+                        "validator": {
+                            "className": "",
+                            "properties": {}
+                        },
+                        "label": "Status",
+                        "disableIncrementDecrementArrow": "",
+                        "encryption": "",
+                        "readonly": "true",
+                        "size": "",
+                        "workflowVariable": "",
+                        "style": "",
+                        "id": "status",
+                        "placeholder": "",
+                        "iconIncluded": false,
+                        "value": "pending",
+                        "readonlyLabel": "true",
+                        "storeNumeric": ""
+                    }
+                },
+                {
                     "className": "org.joget.apps.form.lib.IdGeneratorField",
                     "properties": {
                         "format": "ID-??????",
