@@ -3,25 +3,129 @@
         "className": "",
         "properties": {}
     },
-    "rowActions": [],
+    "rowActions": [
+        {
+            "className": "org.joget.apps.datalist.lib.HyperlinkDataListAction",
+            "id": "rowAction_1",
+            "properties": {
+                "hrefColumn": "id",
+                "hrefParam": "id",
+                "rules": [],
+                "label": "Edit",
+                "href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/order_list?id={id}&_mode=edit",
+                "confirmation": "",
+                "link-css-display-type": "btn btn-sm btn-primary",
+                "datalist_type": "row_action",
+                "iconIncluded": false,
+                "target": "_self",
+                "header_label": ""
+            }
+        },
+        {
+            "className": "org.joget.apps.datalist.lib.FormRowDeleteDataListAction",
+            "id": "rowAction_0",
+            "properties": {
+                "deleteFiles": "false",
+                "deleteGridData": "false",
+                "deleteSubformData": "false",
+                "label": "Delete",
+                "link-css-display-type": "btn btn-sm btn-danger",
+                "abortRelatedRunningProcesses": "false"
+            }
+        }
+    ],
     "columns": [
         {
             "filterable": true,
             "hidden": "false",
-            "name": "id",
-            "id": "column_0",
-            "label": "ID",
+            "renderHtml": "",
+            "format": {
+                "className": "",
+                "properties": {}
+            },
+            "label": "order id",
             "sortable": "false",
-            "datalist_type": "column"
+            "datalist_type": "column",
+            "exclude_export": "",
+            "name": "field1",
+            "width": "",
+            "headerAlignment": "",
+            "action": {
+                "className": "",
+                "properties": {}
+            },
+            "style": "",
+            "id": "column_5",
+            "alignment": ""
         },
         {
             "filterable": true,
             "hidden": "false",
-            "name": "orders",
-            "id": "column_1",
-            "label": "orders",
+            "renderHtml": "",
+            "format": {
+                "className": "",
+                "properties": {}
+            },
+            "label": "Total Order Qty",
             "sortable": "false",
-            "datalist_type": "column"
+            "datalist_type": "column",
+            "exclude_export": "",
+            "name": "total_qty",
+            "width": "",
+            "headerAlignment": "",
+            "action": {
+                "className": "",
+                "properties": {}
+            },
+            "style": "",
+            "id": "column_2",
+            "alignment": ""
+        },
+        {
+            "filterable": true,
+            "hidden": "false",
+            "renderHtml": "",
+            "format": {
+                "className": "",
+                "properties": {}
+            },
+            "label": "Created At",
+            "sortable": "false",
+            "datalist_type": "column",
+            "exclude_export": "",
+            "name": "dateCreated",
+            "width": "",
+            "headerAlignment": "",
+            "action": {
+                "className": "",
+                "properties": {}
+            },
+            "style": "",
+            "id": "column_3",
+            "alignment": ""
+        },
+        {
+            "filterable": true,
+            "hidden": "false",
+            "renderHtml": "",
+            "format": {
+                "className": "",
+                "properties": {}
+            },
+            "label": "Updated At",
+            "sortable": "false",
+            "datalist_type": "column",
+            "exclude_export": "",
+            "name": "dateModified",
+            "width": "",
+            "headerAlignment": "",
+            "action": {
+                "className": "",
+                "properties": {}
+            },
+            "style": "",
+            "id": "column_6",
+            "alignment": ""
         }
     ],
     "pageSize": "0",
@@ -39,17 +143,6 @@
             "cacheRowCount": ""
         }
     },
-    "actions": [{
-        "className": "org.joget.plugin.enterprise.JdbcDatalistAction",
-        "id": "action_0",
-        "properties": {
-            "query": "SELECT id FROM app_fd_order; ",
-            "label": "Database SQL Query",
-            "jdbcDatasource": "default",
-            "confirmation": "",
-            "datalist_type": "action",
-            "iconIncluded": false
-        }
-    }],
+    "actions": [],
     "order": ""
 }
