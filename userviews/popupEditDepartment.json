@@ -30,7 +30,7 @@
                 "label": "Form",
                 "messageShowAfterComplete": "",
                 "userviewCacheDuration": "",
-                "submitButtonLabel": "",
+                "submitButtonLabel": "Update",
                 "userviewCacheScope": "",
                 "readonlyLabel": "true"
             }
