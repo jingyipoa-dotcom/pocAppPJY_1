@@ -56,25 +56,10 @@
         {
             "filterable": true,
             "hidden": "false",
-            "renderHtml": "",
-            "format": {
-                "className": "",
-                "properties": {}
-            },
+            "name": "order_id",
+            "id": "column_1",
             "label": "Order ID",
-            "sortable": "false",
-            "datalist_type": "column",
-            "exclude_export": "",
-            "name": "field1",
-            "width": "",
-            "headerAlignment": "",
-            "action": {
-                "className": "",
-                "properties": {}
-            },
-            "style": "",
-            "id": "column_5",
-            "alignment": ""
+            "sortable": "false"
         },
         {
             "filterable": true,
