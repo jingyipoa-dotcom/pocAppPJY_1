@@ -3,21 +3,49 @@
     "categories": [{
         "className": "org.joget.apps.userview.model.UserviewCategory",
         "menus": [{
-            "className": "org.joget.apps.userview.lib.HtmlPage",
+            "className": "org.joget.apps.userview.lib.FormMenu",
             "properties": {
-                "userviewCacheDuration": "",
-                "userviewCacheScope": "",
-                "id": "0a0e4a82-ecf3-4694-aa03-372b3045edc7",
-                "label": "Welcome",
+                "loadDataWithKey": "",
+                "redirectUrlOnCancel": "",
+                "actionOnCancel": "",
+                "redirectTargetOnCancel": "top",
+                "customFooter": "",
+                "paramName": "",
                 "enableOffline": "",
-                "customId": "welcome",
-                "content": "<p>p<\/p>",
-                "style-display": "none"
+                "afterSavedReloadTarget": "true",
+                "customId": "view_order",
+                "showInPopupDialog": "Yes",
+                "readonly": "Yes",
+                "cancelButtonLabel": "",
+                "actionAfterSaved": "",
+                "showEditButton": "",
+                "id": "B9E5F5BBF281492AA0755551C28A5E9D",
+                "iconIncluded": false,
+                "redirectUrlAfterComplete": "",
+                "fieldPassover": "",
+                "formId": "orderSubmitForm",
+                "customHeader": "",
+                "fieldPassoverMethod": "append",
+                "redirectTargetOnComplete": "",
+                "keyName": "",
+                "label": "View Order",
+                "messageShowAfterComplete": "",
+                "userviewCacheDuration": "",
+                "submitButtonLabel": "",
+                "userviewCacheScope": "",
+                "readonlyLabel": "true"
             }
         }],
         "properties": {
+            "hide": "",
+            "permission": {
+                "className": "",
+                "properties": {}
+            },
+            "comment": "",
             "id": "category-EE74E4F4426241BD9BC3BC73B1D24AC7",
-            "label": "<i class='fa fa-home'><\/i> Home"
+            "label": "<i class=\"fa fa-home\"><\/i> Order",
+            "iconIncluded": true
         }
     }],
     "properties": {
@@ -29,13 +57,14 @@
         "id": "popupViewOrder"
     },
     "setting": {"properties": {
-        "mobileViewDisabled": "",
         "userviewDescription": "",
-        "mobileCacheEnabled": "",
         "userviewId": "popupViewOrder",
         "theme": {
             "className": "org.joget.apps.userview.lib.Dx8TrimedaTheme",
-            "properties": {}
+            "properties": {
+                "mobileViewDisabled": "",
+                "mobileCacheEnabled": ""
+            }
         },
         "permission": {
             "className": "org.joget.apps.userview.lib.LoggedInUserPermission",
