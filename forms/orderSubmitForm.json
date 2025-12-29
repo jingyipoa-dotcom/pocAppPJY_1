@@ -30,11 +30,13 @@
                 {
                     "className": "org.joget.apps.form.lib.IdGeneratorField",
                     "properties": {
+                        "hidden": "",
                         "format": "ID-??????",
+                        "workflowVariable": "",
                         "envVariable": "counter",
-                        "isDistributedGeneration": "false",
-                        "label": "ID Generator",
-                        "id": "field1"
+                        "isDistributedGeneration": "true",
+                        "label": "Order ID",
+                        "id": "order_id"
                     }
                 },
                 {
