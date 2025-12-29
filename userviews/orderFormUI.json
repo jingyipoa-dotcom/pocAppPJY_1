@@ -78,6 +78,77 @@
                         "id": "1BAC41646E5E4E27FA1010575AE79F76",
                         "iconIncluded": false
                     }
+                }
+            ],
+            "properties": {
+                "hide": "",
+                "permission": {
+                    "className": "",
+                    "properties": {}
+                },
+                "comment": "",
+                "label": "Departments",
+                "id": "category-C91A0F7BE3964192E39A57DB89139257",
+                "iconIncluded": false
+            }
+        },
+        {
+            "className": "org.joget.apps.userview.model.UserviewCategory",
+            "menus": [
+                {
+                    "className": "org.joget.apps.userview.lib.FormMenu",
+                    "properties": {
+                        "loadDataWithKey": "",
+                        "redirectUrlOnCancel": "",
+                        "actionOnCancel": "",
+                        "redirectTargetOnCancel": "top",
+                        "customFooter": "",
+                        "paramName": "",
+                        "enableOffline": "",
+                        "afterSavedReloadTarget": "true",
+                        "customId": "",
+                        "showInPopupDialog": "",
+                        "readonly": "",
+                        "cancelButtonLabel": "",
+                        "actionAfterSaved": "",
+                        "id": "1A5E776B66334ABE778277A10F095A24",
+                        "iconIncluded": false,
+                        "redirectUrlAfterComplete": "",
+                        "fieldPassover": "",
+                        "formId": "orderSubmitForm",
+                        "customHeader": "",
+                        "fieldPassoverMethod": "append",
+                        "redirectTargetOnComplete": "",
+                        "keyName": "",
+                        "label": "Form",
+                        "messageShowAfterComplete": "",
+                        "userviewCacheDuration": "",
+                        "submitButtonLabel": "",
+                        "userviewCacheScope": "",
+                        "readonlyLabel": "true"
+                    }
+                },
+                {
+                    "className": "org.joget.apps.userview.lib.DataListMenu",
+                    "properties": {
+                        "cacheAllLinks": "",
+                        "customHeader": "",
+                        "keyName": "",
+                        "customFooter": "",
+                        "label": "List",
+                        "enableOffline": "",
+                        "customId": "",
+                        "buttonPosition": "bothLeft",
+                        "datalistId": "order_list",
+                        "checkboxPosition": "left",
+                        "selectionType": "multiple",
+                        "userviewCacheDuration": "",
+                        "cacheListAction": "",
+                        "userviewCacheScope": "",
+                        "rowCount": "",
+                        "id": "03F7BD05580141A582BA25C304CA49DA",
+                        "iconIncluded": false
+                    }
                 },
                 {
                     "className": "org.joget.apps.userview.lib.FormMenu",
@@ -120,8 +191,8 @@
                     "properties": {}
                 },
                 "comment": "",
-                "label": "Departments",
-                "id": "category-C91A0F7BE3964192E39A57DB89139257",
+                "label": "Orders",
+                "id": "category-08EF0039012B4534BF6294A797BFA03A",
                 "iconIncluded": false
             }
         }
