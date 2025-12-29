@@ -43,7 +43,7 @@
         "className": "org.joget.plugin.enterprise.JdbcDatalistAction",
         "id": "action_0",
         "properties": {
-            "query": "SELECT * FROM app_fd_order; ",
+            "query": "SELECT * FROM app_fd_order where order_qty=0; ",
             "label": "Database SQL Query",
             "jdbcDatasource": "default",
             "confirmation": "",
