@@ -1,14 +1,113 @@
 {
     "elements": [{
         "elements": [{
-            "elements": [],
+            "elements": [
+                {
+                    "className": "org.joget.apps.form.lib.IdGeneratorField",
+                    "properties": {
+                        "format": "ID-??????",
+                        "envVariable": "counter",
+                        "isDistributedGeneration": "false",
+                        "label": "ID Generator",
+                        "id": "field1"
+                    }
+                },
+                {
+                    "className": "org.joget.plugin.enterprise.SpreadSheetGrid",
+                    "properties": {
+                        "showRowNumber": "true",
+                        "validateMaxRow": "",
+                        "disabledDelete": "",
+                        "validateMinRow": "",
+                        "errorMessage": "Invalid number of rows",
+                        "validator": {
+                            "className": "",
+                            "properties": {}
+                        },
+                        "fixedColumnsLeft": "0",
+                        "label": "Orders",
+                        "headerSorting": "true",
+                        "storeBinder": {
+                            "className": "",
+                            "properties": {}
+                        },
+                        "minSpareRows": "1",
+                        "sortingField": "",
+                        "readonly": "",
+                        "loadBinder": {
+                            "className": "",
+                            "properties": {}
+                        },
+                        "disabledAdd": "",
+                        "maxHeight": "",
+                        "options": [
+                            {
+                                "enableSummary": "",
+                                "readonly": "",
+                                "format": "",
+                                "width": "",
+                                "regexValidator": "",
+                                "formula": "",
+                                "label": "M_PLUCODE",
+                                "formatType": "",
+                                "value": "m_plucode"
+                            },
+                            {
+                                "enableSummary": "",
+                                "readonly": "",
+                                "format": "",
+                                "width": "",
+                                "regexValidator": "",
+                                "formula": "",
+                                "label": "M_DEPARTMENT",
+                                "formatType": "",
+                                "value": "department"
+                            },
+                            {
+                                "enableSummary": "",
+                                "readonly": "",
+                                "format": "",
+                                "width": "",
+                                "regexValidator": "",
+                                "formula": "",
+                                "label": "ORDER QTY",
+                                "formatType": "",
+                                "value": "order_qty"
+                            }
+                        ],
+                        "customSettings": "",
+                        "id": "orders"
+                    }
+                }
+            ],
             "className": "org.joget.apps.form.model.Column",
             "properties": {"width": "100%"}
         }],
         "className": "org.joget.apps.form.model.Section",
         "properties": {
-            "label": "Section",
-            "id": "section1"
+            "visibilityControl": "",
+            "permissionReadonly": "",
+            "permission": {
+                "className": "",
+                "properties": {}
+            },
+            "label": "Order Details",
+            "reverse": "",
+            "storeBinder": {
+                "className": "",
+                "properties": {}
+            },
+            "visibilityValue": "",
+            "regex": "",
+            "readonly": "",
+            "loadBinder": {
+                "className": "",
+                "properties": {}
+            },
+            "comment": "",
+            "id": "order_details",
+            "join": "",
+            "readonlyLabel": ""
         }
     }],
     "className": "org.joget.apps.form.model.Form",
