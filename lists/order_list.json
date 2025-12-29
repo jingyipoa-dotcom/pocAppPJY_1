@@ -1,18 +1,55 @@
 {
-    "rowActions": [],
-    "columns": [],
-    "name": "Order Listing",
-    "pageSize": "0",
-    "orderBy": "",
-    "description": "",
-    "id": "order_list",
-    "filters": [],
-    "binder": {
-        "name": "",
+    "template": {
         "className": "",
         "properties": {}
     },
-    "actions": [],
+    "rowActions": [],
+    "columns": [
+        {
+            "filterable": true,
+            "hidden": "false",
+            "name": "id",
+            "id": "column_0",
+            "label": "ID",
+            "sortable": "false",
+            "datalist_type": "column"
+        },
+        {
+            "filterable": true,
+            "hidden": "false",
+            "name": "orders",
+            "id": "column_1",
+            "label": "orders",
+            "sortable": "false",
+            "datalist_type": "column"
+        }
+    ],
+    "pageSize": "0",
+    "orderBy": "",
+    "description": "",
+    "filters": [],
     "pageSizeSelectorOptions": "10,20,30,40,50,100",
+    "name": "Order Listing",
+    "id": "order_list",
+    "binder": {
+        "className": "org.joget.apps.datalist.lib.FormRowDataListBinder",
+        "properties": {
+            "formDefId": "orderSubmitForm",
+            "extraCondition": "",
+            "cacheRowCount": ""
+        }
+    },
+    "actions": [{
+        "className": "org.joget.plugin.enterprise.JdbcDatalistAction",
+        "id": "action_0",
+        "properties": {
+            "query": "SELECT * FROM app_fd_order; ",
+            "label": "Database SQL Query",
+            "jdbcDatasource": "default",
+            "confirmation": "",
+            "datalist_type": "action",
+            "iconIncluded": false
+        }
+    }],
     "order": ""
 }
