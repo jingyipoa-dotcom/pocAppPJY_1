@@ -9,7 +9,15 @@
    <datalistDefinitionList/>
    <builderDefinitionList/>
    <pluginDefaultPropertiesList/>
-   <environmentVariableList/>
+   <environmentVariableList>
+      <environmentVariable>
+         <id>counter</id>
+         <appId>pocAppPJY</appId>
+         <appVersion>1</appVersion>
+         <value>4</value>
+         <remarks>Used for plugin: Id Generator Field</remarks>
+      </environmentVariable>
+   </environmentVariableList>
    <messageList/>
    <resourceList/>
    <license>SxQCE54Y6eBFB0GDndUT/ddpeO/U8jZg8OGlPLLWQAnNKfQ2rsPkLGVGQUpubGMj</license>
