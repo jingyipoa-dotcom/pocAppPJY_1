@@ -157,7 +157,7 @@
                         "redirectTarget": "",
                         "enableOffline": "",
                         "afterSavedReloadTarget": "true",
-                        "customId": "",
+                        "customId": "create_new_order",
                         "messageShowAfterComplete": "",
                         "userviewCacheDuration": "",
                         "showInPopupDialog": "",
