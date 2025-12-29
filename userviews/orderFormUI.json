@@ -78,6 +78,39 @@
                         "id": "1BAC41646E5E4E27FA1010575AE79F76",
                         "iconIncluded": false
                     }
+                },
+                {
+                    "className": "org.joget.apps.userview.lib.FormMenu",
+                    "properties": {
+                        "loadDataWithKey": "",
+                        "redirectUrlOnCancel": "",
+                        "actionOnCancel": "",
+                        "redirectTargetOnCancel": "top",
+                        "customFooter": "",
+                        "paramName": "",
+                        "enableOffline": "",
+                        "afterSavedReloadTarget": "true",
+                        "customId": "",
+                        "showInPopupDialog": "",
+                        "readonly": "",
+                        "cancelButtonLabel": "",
+                        "actionAfterSaved": "",
+                        "id": "1A5E776B66334ABE778277A10F095A24",
+                        "iconIncluded": false,
+                        "redirectUrlAfterComplete": "",
+                        "fieldPassover": "",
+                        "formId": "orderSubmitForm",
+                        "customHeader": "",
+                        "fieldPassoverMethod": "append",
+                        "redirectTargetOnComplete": "",
+                        "keyName": "",
+                        "label": "Form",
+                        "messageShowAfterComplete": "",
+                        "userviewCacheDuration": "",
+                        "submitButtonLabel": "",
+                        "userviewCacheScope": "",
+                        "readonlyLabel": "true"
+                    }
                 }
             ],
             "properties": {
