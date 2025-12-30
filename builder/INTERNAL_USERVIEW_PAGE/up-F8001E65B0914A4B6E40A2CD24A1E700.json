@@ -1,5 +1,32 @@
 {
-    "elements": [{"className": "menu-component"}],
+    "elements": [
+        {"className": "menu-component"},
+        {
+            "className": "org.joget.plugin.enterprise.DataListInboxMenu",
+            "properties": {
+                "appFilter": "activity",
+                "list-customFooter": "",
+                "cacheAllLinks": "",
+                "assignment-customHeader": "",
+                "keyName": "",
+                "assignment-customFooter": "",
+                "label": "List Inbox",
+                "activityDefId": "approveReject",
+                "enableOffline": "",
+                "customId": "approvalList",
+                "showDetail": "",
+                "datalistId": "pendingApproveList",
+                "userviewCacheDuration": "",
+                "cacheListAction": "",
+                "processId": "orderProcess",
+                "userviewCacheScope": "",
+                "showPopup": "",
+                "rowCount": "",
+                "id": "807D94697E2B486E09BA24890FA1C07E",
+                "list-customHeader": ""
+            }
+        }
+    ],
     "className": "org.joget.apps.userview.model.UserviewPage",
     "properties": {"id": "up-F8001E65B0914A4B6E40A2CD24A1E700"}
 }
