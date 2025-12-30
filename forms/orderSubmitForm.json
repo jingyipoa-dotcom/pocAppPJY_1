@@ -59,7 +59,7 @@
                                 "jdbcDatasource": "default",
                                 "cacheInterval": "",
                                 "emptyLabel": "",
-                                "sql": "SELECT id,concat(department_code,'',department_name) FROM app_fd_department;"
+                                "sql": "SELECT id,concat(c_department_code,'',c_department_name) FROM app_fd_department;"
                             }
                         },
                         "options": [],
