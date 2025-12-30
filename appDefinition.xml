@@ -33,9 +33,9 @@
                <packageActivityForm>
                   <processDefId>orderProcess</processDefId>
                   <activityDefId>runProcess</activityDefId>
-                  <formId>orderSubmitForm</formId>
+                  <formId></formId>
                   <type>SINGLE</type>
-                  <autoContinue>true</autoContinue>
+                  <autoContinue>false</autoContinue>
                   <disableSaveAsDraft>false</disableSaveAsDraft>
                </packageActivityForm>
             </entry>
