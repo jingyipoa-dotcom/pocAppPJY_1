@@ -72,7 +72,7 @@
                 "link-css-display-type": "btn btn-sm btn-primary",
                 "datalist_type": "row_action",
                 "iconIncluded": false,
-                "target": "popup",
+                "target": "_blank",
                 "header_label": ""
             }
         }
