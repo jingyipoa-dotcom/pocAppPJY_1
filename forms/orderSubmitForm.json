@@ -40,37 +40,6 @@
                     }
                 },
                 {
-                    "className": "org.joget.apps.form.lib.SelectBox",
-                    "properties": {
-                        "controlField": "",
-                        "multiple": "",
-                        "validator": {
-                            "className": "",
-                            "properties": {}
-                        },
-                        "label": "Department",
-                        "readonly": "",
-                        "size": "",
-                        "optionsBinder": {
-                            "className": "org.joget.plugin.enterprise.JdbcOptionsBinder",
-                            "properties": {
-                                "useAjax": "",
-                                "addEmpty": "true",
-                                "jdbcDatasource": "default",
-                                "cacheInterval": "",
-                                "emptyLabel": "",
-                                "sql": "SELECT id,concat(c_department_code,' ',c_department_name) FROM app_fd_department;"
-                            }
-                        },
-                        "options": [],
-                        "workflowVariable": "",
-                        "id": "department",
-                        "iconIncluded": false,
-                        "value": "",
-                        "readonlyLabel": ""
-                    }
-                },
-                {
                     "className": "org.joget.plugin.enterprise.SpreadSheetGrid",
                     "properties": {
                         "showRowNumber": "true",
