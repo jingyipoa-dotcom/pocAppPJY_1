@@ -172,6 +172,28 @@
                     }
                 },
                 {
+                    "className": "org.joget.apps.userview.lib.InboxMenu",
+                    "properties": {
+                        "appFilter": "process",
+                        "list-customFooter": "",
+                        "cacheAllLinks": "",
+                        "assignment-customHeader": "",
+                        "assignment-customFooter": "",
+                        "label": "List For Approval",
+                        "enableOffline": "",
+                        "customId": "list_for_approval",
+                        "buttonPosition": "bothLeft",
+                        "userviewCacheDuration": "",
+                        "processId": "orderProcess",
+                        "userviewCacheScope": "",
+                        "showPopup": "",
+                        "rowCount": "",
+                        "id": "F2027CB8879B496550447D62E7CBF7DD",
+                        "iconIncluded": false,
+                        "list-customHeader": ""
+                    }
+                },
+                {
                     "className": "org.joget.apps.userview.lib.FormMenu",
                     "properties": {
                         "loadDataWithKey": "",
