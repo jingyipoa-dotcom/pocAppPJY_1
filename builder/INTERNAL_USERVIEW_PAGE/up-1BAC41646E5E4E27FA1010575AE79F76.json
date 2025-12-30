@@ -1,0 +1,19 @@
+{
+    "elements": [
+        {
+            "className": "org.joget.apps.userview.lib.component.ButtonComponent",
+            "properties": {
+                "attr-data-events-listening": [],
+                "attr-target": "_parent",
+                "css-display-type": "btn btn-primary",
+                "textContent": "<p style=\"text-align: center;\">Create New Department<\/p>",
+                "id": "785A1D9EA6F74316EB10632F5138FEFB",
+                "attr-href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/add_new_department",
+                "customId": "create_new_department"
+            }
+        },
+        {"className": "menu-component"}
+    ],
+    "className": "org.joget.apps.userview.model.UserviewPage",
+    "properties": {"id": "up-1BAC41646E5E4E27FA1010575AE79F76"}
+}

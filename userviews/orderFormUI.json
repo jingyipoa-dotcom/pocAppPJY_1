@@ -52,7 +52,7 @@
                         "label": "Add New Department",
                         "messageShowAfterComplete": "",
                         "userviewCacheDuration": "",
-                        "submitButtonLabel": "Create New Department",
+                        "submitButtonLabel": "Submit",
                         "userviewCacheScope": "",
                         "readonlyLabel": "true"
                     }
