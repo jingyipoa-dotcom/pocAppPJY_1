@@ -15,8 +15,8 @@
                   <activityDefId>approveReject</activityDefId>
                   <formId>orderApprovalForm</formId>
                   <type>SINGLE</type>
-                  <autoContinue>true</autoContinue>
-                  <disableSaveAsDraft>true</disableSaveAsDraft>
+                  <autoContinue>false</autoContinue>
+                  <disableSaveAsDraft>false</disableSaveAsDraft>
                </packageActivityForm>
             </entry>
             <entry>
@@ -46,7 +46,7 @@
                   <activityDefId>submitOrder</activityDefId>
                   <formId>orderSubmitForm</formId>
                   <type>SINGLE</type>
-                  <autoContinue>true</autoContinue>
+                  <autoContinue>false</autoContinue>
                   <disableSaveAsDraft>false</disableSaveAsDraft>
                </packageActivityForm>
             </entry>
