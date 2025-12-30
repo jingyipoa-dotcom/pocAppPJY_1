@@ -63,10 +63,25 @@
         {
             "filterable": true,
             "hidden": "false",
-            "name": "order_id",
-            "id": "column_1",
+            "renderHtml": "",
+            "format": {
+                "className": "",
+                "properties": {}
+            },
             "label": "Order ID",
-            "sortable": "false"
+            "sortable": "true",
+            "datalist_type": "column",
+            "exclude_export": "",
+            "name": "order_id",
+            "width": "",
+            "headerAlignment": "",
+            "action": {
+                "className": "",
+                "properties": {}
+            },
+            "style": "",
+            "id": "column_1",
+            "alignment": ""
         },
         {
             "filterable": true,
@@ -77,7 +92,7 @@
                 "properties": {}
             },
             "label": "Total Order Qty",
-            "sortable": "false",
+            "sortable": "true",
             "datalist_type": "column",
             "exclude_export": "",
             "name": "total_qty",
@@ -100,7 +115,7 @@
                 "properties": {}
             },
             "label": "Status",
-            "sortable": "false",
+            "sortable": "true",
             "datalist_type": "column",
             "exclude_export": "",
             "name": "status",
