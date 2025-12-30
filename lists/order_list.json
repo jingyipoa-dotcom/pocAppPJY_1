@@ -62,9 +62,9 @@
             "className": "org.joget.apps.datalist.lib.HyperlinkDataListAction",
             "id": "rowAction_3",
             "properties": {
-                "hrefColumn": "",
+                "hrefColumn": "id",
                 "link-style-background-color": "#4949FF",
-                "hrefParam": "",
+                "hrefParam": "id",
                 "rules": [],
                 "label": "Approve/Reject",
                 "href": "http://localhost:8080/jw/web/userview/pocAppPJY/popupOrderApproval/_/approval_form?id={id}&_mode=edit",
