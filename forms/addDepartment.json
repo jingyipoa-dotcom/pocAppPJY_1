@@ -8,8 +8,12 @@
                         "requiredSanitize": "",
                         "maxlength": "",
                         "validator": {
-                            "className": "",
-                            "properties": {}
+                            "className": "org.joget.apps.form.lib.DefaultValidator",
+                            "properties": {
+                                "type": "alphanumeric",
+                                "message": "",
+                                "mandatory": "true"
+                            }
                         },
                         "label": "Department Code",
                         "disableIncrementDecrementArrow": "",
@@ -32,8 +36,12 @@
                         "requiredSanitize": "",
                         "maxlength": "",
                         "validator": {
-                            "className": "",
-                            "properties": {}
+                            "className": "org.joget.apps.form.lib.DefaultValidator",
+                            "properties": {
+                                "type": "alphabet",
+                                "message": "",
+                                "mandatory": "true"
+                            }
                         },
                         "label": "Department Name",
                         "disableIncrementDecrementArrow": "",
