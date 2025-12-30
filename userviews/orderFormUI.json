@@ -67,7 +67,7 @@
                         "label": "Department List",
                         "enableOffline": "",
                         "customId": "department_list",
-                        "buttonPosition": "bothLeft",
+                        "buttonPosition": "bottomRight",
                         "datalistId": "departmentList",
                         "checkboxPosition": "left",
                         "selectionType": "multiple",

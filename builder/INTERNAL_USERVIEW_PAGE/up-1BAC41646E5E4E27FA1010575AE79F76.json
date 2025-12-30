@@ -1,5 +1,6 @@
 {
     "elements": [
+        {"className": "menu-component"},
         {
             "className": "org.joget.apps.userview.lib.component.ButtonComponent",
             "properties": {
@@ -11,8 +12,7 @@
                 "attr-href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/add_new_department",
                 "customId": "create_new_department"
             }
-        },
-        {"className": "menu-component"}
+        }
     ],
     "className": "org.joget.apps.userview.model.UserviewPage",
     "properties": {"id": "up-1BAC41646E5E4E27FA1010575AE79F76"}
