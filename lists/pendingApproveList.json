@@ -64,11 +64,8 @@
             "hidden": "false",
             "renderHtml": "",
             "format": {
-                "className": "org.joget.plugin.enterprise.DateFormatter",
-                "properties": {
-                    "dateStoreInUTC": "true",
-                    "displayFormat": "dd/MM/yyyy"
-                }
+                "className": "org.joget.BeanShellFormatter",
+                "properties": {"script": "import java.text.SimpleDateFormat;\nimport java.util.Date;\nimport java.util.TimeZone;\nimport java.util.Map;\n\nMap rowMap = (Map) row;\nObject val = rowMap.get(\"dateCreated\"); \n\nif (val == null) return \"\";\n\ntry {\n    Date dateObject;\n    \n    if (val instanceof Date) {\n        dateObject = (Date) val;\n    } else {\n        String dateStr = val.toString().trim();\n        \n        // Based on your error message, the input format is \"dd-MM-yyyy hh:mm a\"\n        // We define that here so Java can read it correctly\n        SimpleDateFormat sdfInput = new SimpleDateFormat(\"dd-MM-yyyy hh:mm a\");\n        \n        // Tell Java this input string represents UTC time\n        sdfInput.setTimeZone(TimeZone.getTimeZone(\"UTC\"));\n        dateObject = sdfInput.parse(dateStr);\n    }\n\n    // Now format it for display in Local KL Time\n    SimpleDateFormat sdfOutput = new SimpleDateFormat(\"dd-MMM-yyyy hh:mm a\");\n    sdfOutput.setTimeZone(TimeZone.getTimeZone(\"Asia/Kuala_Lumpur\"));\n\n    return sdfOutput.format(dateObject);\n\n} catch (Exception e) {\n    // If it still fails, show the error message to debug\n    return \"Parse Error: \" + e.getMessage() + \" for value [\" + val + \"]\";\n}"}
             },
             "label": "Date Created",
             "sortable": "true",
@@ -88,10 +85,25 @@
         {
             "filterable": true,
             "hidden": "false",
-            "name": "dateModified",
-            "id": "column_4",
+            "renderHtml": "",
+            "format": {
+                "className": "org.joget.BeanShellFormatter",
+                "properties": {"script": "import java.text.SimpleDateFormat;\nimport java.util.Date;\nimport java.util.TimeZone;\nimport java.util.Map;\n\nMap rowMap = (Map) row;\nObject val = rowMap.get(\"dateModified\"); \n\nif (val == null) return \"\";\n\ntry {\n    Date dateObject;\n    \n    if (val instanceof Date) {\n        dateObject = (Date) val;\n    } else {\n        String dateStr = val.toString().trim();\n        \n        // Based on your error message, the input format is \"dd-MM-yyyy hh:mm a\"\n        // We define that here so Java can read it correctly\n        SimpleDateFormat sdfInput = new SimpleDateFormat(\"dd-MM-yyyy hh:mm a\");\n        \n        // Tell Java this input string represents UTC time\n        sdfInput.setTimeZone(TimeZone.getTimeZone(\"UTC\"));\n        dateObject = sdfInput.parse(dateStr);\n    }\n\n    // Now format it for display in Local KL Time\n    SimpleDateFormat sdfOutput = new SimpleDateFormat(\"dd-MMM-yyyy hh:mm a\");\n    sdfOutput.setTimeZone(TimeZone.getTimeZone(\"Asia/Kuala_Lumpur\"));\n\n    return sdfOutput.format(dateObject);\n\n} catch (Exception e) {\n    // If it still fails, show the error message to debug\n    return \"Parse Error: \" + e.getMessage() + \" for value [\" + val + \"]\";\n}"}
+            },
             "label": "Date Modified",
-            "sortable": "false"
+            "sortable": "false",
+            "datalist_type": "column",
+            "exclude_export": "",
+            "name": "dateModified",
+            "width": "",
+            "headerAlignment": "",
+            "action": {
+                "className": "",
+                "properties": {}
+            },
+            "style": "",
+            "id": "column_4",
+            "alignment": ""
         }
     ],
     "pageSize": "0",
