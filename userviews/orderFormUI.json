@@ -62,6 +62,7 @@
                     "properties": {
                         "cacheAllLinks": "",
                         "customHeader": "",
+                        "style-position": "absolute",
                         "keyName": "",
                         "customFooter": "",
                         "label": "Department List",
@@ -72,8 +73,10 @@
                         "checkboxPosition": "left",
                         "selectionType": "multiple",
                         "userviewCacheDuration": "",
+                        "style-padding-bottom": "1px",
                         "cacheListAction": "",
                         "userviewCacheScope": "",
+                        "style-margin-bottom": "1px",
                         "rowCount": "",
                         "id": "1BAC41646E5E4E27FA1010575AE79F76",
                         "iconIncluded": false
