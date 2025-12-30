@@ -20,22 +20,24 @@
                </packageActivityForm>
             </entry>
             <entry>
-               <string>process1::runProcess</string>
-               <packageActivityForm>
-                  <processDefId>process1</processDefId>
-                  <activityDefId>runProcess</activityDefId>
-                  <autoContinue>false</autoContinue>
-                  <disableSaveAsDraft>false</disableSaveAsDraft>
-               </packageActivityForm>
-            </entry>
-            <entry>
                <string>orderProcess::runProcess</string>
                <packageActivityForm>
                   <processDefId>orderProcess</processDefId>
                   <activityDefId>runProcess</activityDefId>
                   <formId>orderSubmitForm</formId>
                   <type>SINGLE</type>
-                  <autoContinue>true</autoContinue>
+                  <autoContinue>false</autoContinue>
+                  <disableSaveAsDraft>false</disableSaveAsDraft>
+               </packageActivityForm>
+            </entry>
+            <entry>
+               <string>orderProcess::submitOrder</string>
+               <packageActivityForm>
+                  <processDefId>orderProcess</processDefId>
+                  <activityDefId>submitOrder</activityDefId>
+                  <formId>orderSubmitForm</formId>
+                  <type>SINGLE</type>
+                  <autoContinue>false</autoContinue>
                   <disableSaveAsDraft>false</disableSaveAsDraft>
                </packageActivityForm>
             </entry>
@@ -43,30 +45,12 @@
          <packageActivityPluginMap/>
          <packageParticipantMap>
             <entry>
-               <string>orderProcess::processStartWhiteList</string>
-               <packageParticipant>
-                  <processDefId>orderProcess</processDefId>
-                  <participantId>processStartWhiteList</participantId>
-                  <type>role</type>
-                  <value>adminUser</value>
-               </packageParticipant>
-            </entry>
-            <entry>
                <string>orderProcess::approver</string>
                <packageParticipant>
                   <processDefId>orderProcess</processDefId>
                   <participantId>approver</participantId>
                   <type>user</type>
                   <value>admin;cat</value>
-               </packageParticipant>
-            </entry>
-            <entry>
-               <string>process1::processStartWhiteList</string>
-               <packageParticipant>
-                  <processDefId>process1</processDefId>
-                  <participantId>processStartWhiteList</participantId>
-                  <type>role</type>
-                  <value>adminUser</value>
                </packageParticipant>
             </entry>
          </packageParticipantMap>

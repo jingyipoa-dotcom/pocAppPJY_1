@@ -14,7 +14,7 @@
          <id>counter</id>
          <appId>pocAppPJY</appId>
          <appVersion>1</appVersion>
-         <value>4</value>
+         <value>6</value>
          <remarks>Used for plugin: Id Generator Field</remarks>
       </environmentVariable>
    </environmentVariableList>
