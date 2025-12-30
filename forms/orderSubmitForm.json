@@ -55,10 +55,11 @@
                             "className": "org.joget.plugin.enterprise.JdbcOptionsBinder",
                             "properties": {
                                 "useAjax": "",
-                                "addEmpty": "",
+                                "addEmpty": "true",
                                 "jdbcDatasource": "default",
                                 "cacheInterval": "",
-                                "sql": "SELECT id,concat(department_code,'',department_name) FROM app_fd_department"
+                                "emptyLabel": "",
+                                "sql": "SELECT id,concat(department_code,' ',department_name) FROM app_fd_department;"
                             }
                         },
                         "options": [],
