@@ -57,6 +57,24 @@
                 "abortRelatedRunningProcesses": "",
                 "header_label": ""
             }
+        },
+        {
+            "className": "org.joget.apps.datalist.lib.HyperlinkDataListAction",
+            "id": "rowAction_3",
+            "properties": {
+                "hrefColumn": "",
+                "link-style-background-color": "#4949FF",
+                "hrefParam": "",
+                "rules": [],
+                "label": "Approve/Reject",
+                "href": "http://localhost:8080/jw/web/userview/pocAppPJY/popupViewOrder/_/view_order?id={id}&_mode=edit",
+                "confirmation": "",
+                "link-css-display-type": "btn btn-sm btn-primary",
+                "datalist_type": "row_action",
+                "iconIncluded": false,
+                "target": "popup",
+                "header_label": ""
+            }
         }
     ],
     "columns": [
