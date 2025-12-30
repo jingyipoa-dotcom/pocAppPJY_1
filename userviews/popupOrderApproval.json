@@ -1,0 +1,46 @@
+{
+    "className": "org.joget.apps.userview.model.Userview",
+    "categories": [{
+        "className": "org.joget.apps.userview.model.UserviewCategory",
+        "menus": [{
+            "className": "org.joget.apps.userview.lib.HtmlPage",
+            "properties": {
+                "userviewCacheDuration": "",
+                "userviewCacheScope": "",
+                "id": "5eecd62f-273c-4ec9-94ce-8a107c491638",
+                "label": "Welcome",
+                "enableOffline": "",
+                "customId": "welcome",
+                "content": "<p>p<\/p>",
+                "style-display": "none"
+            }
+        }],
+        "properties": {
+            "id": "category-EE74E4F4426241BD9BC3BC73B1D24AC7",
+            "label": "<i class='fa fa-home'><\/i> Home"
+        }
+    }],
+    "properties": {
+        "logoutText": "Logout",
+        "welcomeMessage": "#date.EEE, d MMM yyyy#",
+        "name": "Popup Order Approval UI",
+        "description": "",
+        "footerMessage": "Powered by Joget",
+        "id": "popupOrderApproval"
+    },
+    "setting": {"properties": {
+        "mobileViewDisabled": "",
+        "userviewDescription": "",
+        "mobileCacheEnabled": "",
+        "userviewId": "popupOrderApproval",
+        "theme": {
+            "className": "org.joget.apps.userview.lib.Dx8TrimedaTheme",
+            "properties": {}
+        },
+        "permission": {
+            "className": "org.joget.apps.userview.lib.LoggedInUserPermission",
+            "properties": {}
+        },
+        "userviewName": "Popup Order Approval UI"
+    }}
+}
