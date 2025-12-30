@@ -67,7 +67,7 @@
                 "hrefParam": "assignmentId",
                 "rules": [],
                 "label": "Approve/Reject",
-                "href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/?activityId=#assignment.id#&_mode=assignment",
+                "href": "http://localhost:8080/jw/web/userview/pocAppPJY/orderFormUI/_/list_for_approval?activityId=#assignment.id#&_mode=assignment",
                 "confirmation": "",
                 "link-css-display-type": "btn btn-sm btn-primary",
                 "datalist_type": "row_action",
