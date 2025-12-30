@@ -166,7 +166,7 @@
                         "enableOffline": "",
                         "customId": "pending_approval",
                         "showDetail": "",
-                        "datalistId": "order_list",
+                        "datalistId": "pendingApproveList",
                         "userviewCacheDuration": "",
                         "cacheListAction": "",
                         "processId": "orderProcess",
