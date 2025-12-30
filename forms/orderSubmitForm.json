@@ -145,7 +145,7 @@
                             "operation": "sum",
                             "fieldId": "orders.order_qty"
                         }],
-                        "hidden": "true",
+                        "hidden": "",
                         "prefix": "",
                         "equation": "",
                         "validator": {
