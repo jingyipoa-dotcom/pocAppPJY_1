@@ -126,39 +126,6 @@
                     }
                 },
                 {
-                    "className": "org.joget.apps.userview.lib.FormMenu",
-                    "properties": {
-                        "loadDataWithKey": "",
-                        "redirectUrlOnCancel": "",
-                        "actionOnCancel": "",
-                        "redirectTargetOnCancel": "top",
-                        "customFooter": "",
-                        "paramName": "",
-                        "enableOffline": "",
-                        "afterSavedReloadTarget": "true",
-                        "customId": "add_new_order",
-                        "showInPopupDialog": "",
-                        "readonly": "",
-                        "cancelButtonLabel": "",
-                        "actionAfterSaved": "",
-                        "id": "1A5E776B66334ABE778277A10F095A24",
-                        "iconIncluded": false,
-                        "redirectUrlAfterComplete": "",
-                        "fieldPassover": "",
-                        "formId": "orderSubmitForm",
-                        "customHeader": "",
-                        "fieldPassoverMethod": "append",
-                        "redirectTargetOnComplete": "",
-                        "keyName": "",
-                        "label": "Add New Order",
-                        "messageShowAfterComplete": "",
-                        "userviewCacheDuration": "",
-                        "submitButtonLabel": "Create",
-                        "userviewCacheScope": "",
-                        "readonlyLabel": "true"
-                    }
-                },
-                {
                     "className": "org.joget.plugin.enterprise.DataListInboxMenu",
                     "properties": {
                         "appFilter": "activity",
