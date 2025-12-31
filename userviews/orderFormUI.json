@@ -11,6 +11,7 @@
                     "id": "76c5b83c-b76f-42ca-b1e2-e214d1b7744c",
                     "label": "Welcome",
                     "enableOffline": "",
+                    "iconIncluded": false,
                     "customId": "welcome",
                     "content": "<p>p<\/p>",
                     "style-display": "none"
